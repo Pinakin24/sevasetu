@@ -1,0 +1,17 @@
+export const palette = {
+  ink: "#18332F",
+  teal: "#0B5149",
+  tealDark: "#083E38",
+  tealSoft: "#E3F0EB",
+  saffron: "#F2A93B",
+  saffronSoft: "#FFF1D9",
+  paper: "#FBF8F1",
+  white: "#FFFFFF",
+  line: "#EAE5D9",
+  muted: "#77817C",
+  green: "#328366",
+  red: "#B95145",
+  pale: "#F4F1E9",
+  lilac: "#EEEAF7",
+  blue: "#E6EFF5",
+};

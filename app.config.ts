@@ -30,9 +30,9 @@ const env = {
   // App branding - update these values directly (do not use env vars)
   appName: "SevaSetu — Local Services",
   appSlug: "sevaksetu",
-  // S3 URL of the app logo - set this to the URL returned by generate_image when creating custom logo
-  // Leave empty to use the default icon from assets/images/icon.png
-  logoUrl: "",
+  // Public project logo URL for Webdev project branding metadata.
+  // Native launcher and splash assets remain bundled separately under assets/images/.
+  logoUrl: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663046993533/uMrAcgbPrPgszokr.png",
   scheme: schemeFromBundleId,
   iosBundleId: bundleId,
   androidPackage: bundleId,
@@ -77,7 +77,7 @@ const config: ExpoConfig = {
   },
   android: {
     adaptiveIcon: {
-      backgroundColor: "#E6F4FE",
+      backgroundColor: "#0B5149",
       foregroundImage: "./assets/images/android-icon-foreground.png",
       backgroundImage: "./assets/images/android-icon-background.png",
       monochromeImage: "./assets/images/android-icon-monochrome.png",
@@ -126,9 +126,9 @@ const config: ExpoConfig = {
         image: "./assets/images/splash-icon.png",
         imageWidth: 200,
         resizeMode: "contain",
-        backgroundColor: "#ffffff",
+        backgroundColor: "#FBF8F1",
         dark: {
-          backgroundColor: "#000000",
+          backgroundColor: "#083E38",
         },
       },
     ],
